@@ -1,0 +1,134 @@
+name: Naturia
+version: '${version}'
+main: de.naturia.NaturiaPlugin
+api-version: '26.1'
+description: Naturia Citybuild
+authors: [Naturia]
+softdepend: [Vault, LuckPerms]
+
+commands:
+  naturia:
+    description: Naturia verwalten (reload)
+    usage: /naturia reload
+    permission: naturia.admin
+  menu:
+    description: Öffnet das Hauptmenü
+    usage: /menu
+    permission: naturia.menu
+  balance:
+    description: Kontostand anzeigen
+    usage: /balance [Spieler]
+    aliases: [bal, money]
+    permission: naturia.balance
+  pay:
+    description: Geld überweisen
+    usage: /pay <Spieler> <Betrag>
+    permission: naturia.pay
+  baltop:
+    description: Wirtschaftsrangliste
+    usage: /baltop
+    permission: naturia.baltop
+  transactions:
+    description: Letzte Transaktionen anzeigen
+    usage: /transactions
+    aliases: [tx]
+    permission: naturia.transactions
+  eco:
+    description: Geld verwalten (Admin)
+    usage: /eco <give|take|set> <Spieler> <Betrag>
+    permission: naturia.admin.eco
+  spawn:
+    description: Zum Spawn teleportieren
+    usage: /spawn
+    permission: naturia.spawn
+  setspawn:
+    description: Spawn setzen
+    usage: /setspawn
+    permission: naturia.admin.spawn
+  sethome:
+    description: Home setzen
+    usage: /sethome [Name]
+    permission: naturia.home
+  home:
+    description: Zu einem Home teleportieren
+    usage: /home [Name]
+    permission: naturia.home
+  homes:
+    description: Eigene Homes auflisten
+    usage: /homes
+    permission: naturia.home
+  delhome:
+    description: Home löschen
+    usage: /delhome <Name>
+    permission: naturia.home
+  warp:
+    description: Zu einem Warp teleportieren oder Warps auflisten
+    usage: /warp [Name]
+    permission: naturia.warp
+  setwarp:
+    description: Warp setzen
+    usage: /setwarp <Name>
+    permission: naturia.admin.warp
+  delwarp:
+    description: Warp löschen
+    usage: /delwarp <Name>
+    permission: naturia.admin.warp
+  back:
+    description: Zum letzten Ort zurückkehren
+    usage: /back
+    permission: naturia.back
+  tpa:
+    description: Teleportanfrage senden
+    usage: /tpa <Spieler>
+    permission: naturia.tpa
+  tpaccept:
+    description: Teleportanfrage annehmen
+    usage: /tpaccept
+    permission: naturia.tpa
+  tpdeny:
+    description: Teleportanfrage ablehnen
+    usage: /tpdeny
+    permission: naturia.tpa
+
+permissions:
+  naturia.admin:
+    description: Verwaltung (reload)
+    default: op
+  naturia.admin.eco:
+    description: /eco
+    default: op
+  naturia.admin.spawn:
+    description: /setspawn
+    default: op
+  naturia.admin.warp:
+    description: /setwarp, /delwarp
+    default: op
+  naturia.balance.others:
+    description: Kontostand anderer Spieler sehen
+    default: op
+  naturia.teleport.bypass:
+    description: Teleport ohne Wartezeit
+    default: op
+  naturia.menu:
+    default: true
+  naturia.balance:
+    default: true
+  naturia.pay:
+    default: true
+  naturia.baltop:
+    default: true
+  naturia.transactions:
+    default: true
+  naturia.spawn:
+    default: true
+  naturia.home:
+    default: true
+  naturia.warp:
+    default: true
+  naturia.back:
+    default: true
+  naturia.back.death:
+    description: /back nach dem Tod
+    default: true
+  naturia.tpa:
+    default: true

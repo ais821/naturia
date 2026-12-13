@@ -1,0 +1,71 @@
+# Naturia – Nachrichten (MiniMessage-Format). Platzhalter in {geschweiften Klammern}.
+# Jede Nachricht sollte mit einer Farbe beginnen.
+
+prefix: "<dark_green>Naturia <dark_gray>» "
+
+general:
+  players-only: "<red>Dieser Befehl kann nur von Spielern genutzt werden."
+  player-not-found: "<red>Spieler <white>{player}<red> wurde nicht gefunden."
+  invalid-amount: "<red>Ungültiger Betrag."
+  usage: "<red>Benutzung: <white>{usage}"
+  reloaded: "<green>Konfiguration und Nachrichten wurden neu geladen."
+  db-error: "<red>Ein Datenbankfehler ist aufgetreten. Bitte melde dies einem Admin."
+
+economy:
+  balance-self: "<gray>Dein Kontostand: <gold>{amount}"
+  balance-other: "<gray>Kontostand von <white>{player}<gray>: <gold>{amount}"
+  no-account: "<red>Dieser Spieler hat kein Konto."
+  pay-self: "<red>Du kannst dir selbst kein Geld senden."
+  pay-too-low: "<red>Der Mindestbetrag ist <gold>{amount}<red>."
+  insufficient: "<red>Du hast nicht genug Geld."
+  pay-failed: "<red>Die Überweisung ist fehlgeschlagen."
+  pay-sent: "<gray>Du hast <gold>{amount}<gray> an <white>{player}<gray> gesendet. <dark_gray>(Gebühr: {fee})"
+  pay-received: "<gray>Du hast <gold>{amount}<gray> von <white>{player}<gray> erhalten."
+  baltop-header: "<gold>--- Reichste Spieler ---"
+  baltop-line: "<yellow>{rank}. <white>{player} <dark_gray>- <gold>{amount}"
+  tx-header: "<gold>--- Deine letzten Transaktionen ---"
+  tx-empty: "<gray>Du hast noch keine Transaktionen."
+  tx-in: "<dark_gray>{date} <green>+{amount} <gray>von {player}"
+  tx-out: "<dark_gray>{date} <red>-{amount} <gray>an {player}"
+  server-name: "Server"
+  eco-failed: "<red>Aktion fehlgeschlagen (Betrag zu hoch/niedrig oder zu wenig Guthaben)."
+  eco-done: "<green>Konto von <white>{player}<green> ist jetzt: <gold>{amount}"
+
+teleport:
+  warmup: "<gray>Teleportation zu <white>{target}<gray> in <yellow>{seconds}<gray> Sekunden. Bewege dich nicht!"
+  done: "<green>Du wurdest zu <white>{target}<green> teleportiert."
+  cancelled: "<red>Teleportation abgebrochen, du hast dich bewegt."
+  world-missing: "<red>Das Ziel existiert nicht mehr (Welt nicht geladen)."
+  failed: "<red>Die Teleportation ist fehlgeschlagen."
+  no-back: "<red>Du hast keinen Ort, zu dem du zurückkehren kannst."
+
+spawn:
+  set: "<green>Der Spawn wurde gesetzt."
+
+home:
+  set: "<green>Home <white>{name}<green> wurde gesetzt."
+  limit: "<red>Du hast dein Home-Limit erreicht (<white>{limit}<red>)."
+  invalid-name: "<red>Ungültiger Name. Erlaubt sind 1-16 Zeichen: a-z, 0-9, _ und -."
+  unknown: "<red>Du hast kein Home mit dem Namen <white>{name}<red>."
+  deleted: "<green>Home <white>{name}<green> wurde gelöscht."
+  list: "<gray>Deine Homes (<white>{count}<gray>/<white>{limit}<gray>): <white>{homes}"
+  list-empty: "<gray>Du hast noch keine Homes. Setze eines mit <white>/sethome<gray>."
+
+warp:
+  set: "<green>Warp <white>{name}<green> wurde gesetzt."
+  deleted: "<green>Warp <white>{name}<green> wurde gelöscht."
+  unknown: "<red>Den Warp <white>{name}<red> gibt es nicht."
+  invalid-name: "<red>Ungültiger Name. Erlaubt sind 1-16 Zeichen: a-z, 0-9, _ und -."
+  list: "<gray>Warps: <white>{warps}"
+  list-empty: "<gray>Es gibt noch keine Warps."
+
+tpa:
+  sent: "<gray>Teleportanfrage an <white>{player}<gray> gesendet."
+  received: "<white>{player}<gray> möchte sich zu dir teleportieren. <green>/tpaccept <gray>oder <red>/tpdeny <dark_gray>({seconds}s)"
+  self: "<red>Du kannst dir selbst keine Anfrage senden."
+  none: "<red>Du hast keine offene Teleportanfrage."
+  offline: "<red>Der Spieler ist nicht mehr online."
+  accepted: "<gray>Du hast die Anfrage von <white>{player}<gray> angenommen."
+  accepted-notify: "<white>{player}<green> hat deine Anfrage angenommen."
+  denied: "<gray>Du hast die Anfrage von <white>{player}<gray> abgelehnt."
+  denied-notify: "<red>{player} hat deine Anfrage abgelehnt."

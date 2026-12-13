@@ -1,0 +1,26 @@
+# Naturia – Hauptkonfiguration
+
+database:
+  type: sqlite            # sqlite oder mysql
+  sqlite-file: naturia.db
+  mysql:
+    host: localhost
+    port: 3306
+    database: naturia
+    user: root
+    password: ""
+
+economy:
+  currency-singular: Coin
+  currency-plural: Coins
+  start-balance: 1000.0   # Startkapital für neue Spieler
+  pay-fee-percent: 2.0    # Gebühr bei /pay in Prozent (geht verloren = Geldsenke)
+  min-pay: 1.0            # Mindestbetrag für /pay
+
+teleport:
+  warmup-seconds: 3       # 0 = sofort
+  cancel-on-move: true
+  tpa-timeout-seconds: 60
+
+homes:
+  default-limit: 3        # mehr per Permission naturia.homes.<Anzahl>, z. B. naturia.homes.10
